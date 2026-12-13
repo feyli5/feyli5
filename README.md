@@ -1,15 +1,29 @@
-# Nigerian Retail & POS Cloud MySQL Analytics + Live JSON ETL
+### Hi there, I'm Okpe Levi 👋
 
-An end-to-end **SQL, REST API, and Python** data engineering project connecting **Google Colab** to a live cloud **MySQL** server (hosted on Aiven) to analyze retail and POS transaction performance alongside real-time weather data across **Maraba**, **Ado**, and **Ikeja**.
+I am an aspiring **Data Analyst & AI/ML Engineer** based in Nigeria, passionate about turning real-world local business, logistics, and economic data into actionable insights using **Python, SQL, REST APIs, and Deep Learning**.
 
-## SQL & Data Engineering Concepts Implemented
-* **Live REST API & JSON ETL Pipeline:** Fetched real-time weather JSON (`requests`, `params`) from the Open-Meteo API for Maraba/Ado and Ikeja, transformed it via `Pandas`, and loaded it into a cloud MySQL `live_weather` table.
-* **Schema Design & DDL:** Created relational MySQL tables (`sales`, `branches`, and `live_weather`) with enforced `PRIMARY KEY` constraints via `SQLAlchemy`.
-* **Filtering & Sorting (`WHERE`, `ORDER BY`):** Isolated high-value transactions exceeding **₦20,000** ranked by Naira volume.
-* **Aggregations (`GROUP BY`, `SUM`, `AVG`, `COUNT`):** Calculated total branch revenue, transaction counts, and average ticket size across locations.
-* **Relational Joins (`INNER JOIN`):** Joined transaction logs with branch manager targets to compute target variance across branch leads (**Okpe Levi**, **Jennifer Ebube**, and **Okpe Daniel**).
+---
 
-## Tech Stack
-* **Database:** Cloud MySQL (Aiven)
-* **APIs & Formats:** REST APIs, JSON, Open-Meteo API
-* **Python Libraries:** `SQLAlchemy`, `PyMySQL`, `Pandas`, `Requests`
+### 🚀 Featured Portfolio Projects
+
+#### 1. [Nigerian Retail Price Forecaster (Pure NumPy Neural Network)](https://github.com)
+* **What it does:** A 2-layer feedforward neural network built **100% from scratch using only NumPy** (no PyTorch/TensorFlow) to forecast the shelf price of a 50kg bag of rice based on FX rates, diesel haulage costs, and seasonal demand.
+* **Tech:** `Python`, `NumPy`, `Pandas`, `Matplotlib`
+
+#### 2. [Nigerian Retail & Dispatch Operations Optimizer](https://github.com)
+* **What it does:** End-to-end data simulation, missing-value cleaning, and linear regression modeling comparing fuel drain and POS profit margins across the **Maraba–Garki (Abuja)** and **Ikeja–Lekki (Lagos)** traffic corridors.
+* **Tech:** `Python`, `Pandas`, `NumPy`, `Matplotlib`
+
+#### 3. [Nigerian Retail & POS Cloud MySQL Analytics + Live JSON ETL](https://github.com)
+* **What it does:** An ETL pipeline that pulls **live JSON weather data** from a public REST API for Maraba/Ado and Ikeja, transforms it with Pandas, and loads it into a live cloud **MySQL** server alongside multi-table `INNER JOIN` queries tracking branch manager sales targets.
+* **Tech:** `MySQL`, `REST APIs / JSON`, `SQLAlchemy`, `Pandas`, `Aiven Cloud`
+
+---
+
+### 🛠️ Tools & Skills
+* **Languages & Querying:** Python, SQL (MySQL, SQLite)
+* **Data Engineering & APIs:** Pandas, NumPy, REST APIs (`requests`), JSON Parsing, ETL Pipelines
+* **Machine Learning & Visualization:** Neural Networks from Scratch, Linear Regression, Matplotlib
+* **Platforms:** Google Colab, GitHub, Aiven Cloud Databases
+
+📫 **Connect with me:** https://www.linkedin.com/in/okpe-levi-831b54443/
