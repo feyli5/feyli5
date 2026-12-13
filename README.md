@@ -1,5 +1,5 @@
 ### Hi there, I'm Okpe Levi 👋
-
+### 🔗 (https://nigeria-fintech-credit-ml-br3lajqma6k2xsq8zgdrks.streamlit.app/)
 I am an aspiring **Data Scientist** based in Nigeria, passionate about turning real-world local business, FinTech, logistics, and economic data into actionable insights and predictive models using **Python, SQL, REST APIs, and Machine Learning**.
 
 ---
