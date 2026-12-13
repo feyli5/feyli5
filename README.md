@@ -1,10 +1,10 @@
 ### Hi there, I'm Okpe Levi 👋
 
-I am an aspiring **Data Analyst & AI/ML Engineer** based in Nigeria, passionate about turning real-world local business, logistics, and economic data into actionable insights using **Python, SQL, REST APIs, and Deep Learning**.
+I am an aspiring **Data Scientist & AI/ML Engineer** based in Nigeria, passionate about turning real-world local business, logistics, and economic data into actionable insights using **Python, SQL, REST APIs, and Deep Learning**.
 
 ---
 
-### 🚀 Featured Portfolio Projects
+### 🚀 Featured Data Science Projects
 
 #### 1. [Nigerian Retail Price Forecaster (Pure NumPy Neural Network)](https://github.com)
 * **What it does:** A 2-layer feedforward neural network built **100% from scratch using only NumPy** (no PyTorch/TensorFlow) to forecast the shelf price of a 50kg bag of rice based on FX rates, diesel haulage costs, and seasonal demand.
@@ -20,7 +20,7 @@ I am an aspiring **Data Analyst & AI/ML Engineer** based in Nigeria, passionate 
 
 ---
 
-### 🛠️ Tools & Skills
+### Data Science 🛠️ Tools & Skills
 * **Languages & Querying:** Python, SQL (MySQL, SQLite)
 * **Data Engineering & APIs:** Pandas, NumPy, REST APIs (`requests`), JSON Parsing, ETL Pipelines
 * **Machine Learning & Visualization:** Neural Networks from Scratch, Linear Regression, Matplotlib
